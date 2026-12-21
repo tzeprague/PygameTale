@@ -1,4 +1,9 @@
 # PygameTale
+
+[Development Log](DEVLOG.md) |
+[Project Description](Description.md) |
+[MIT Licence](LICENSE.md)
+
 # Description
 
 ## Introduction
