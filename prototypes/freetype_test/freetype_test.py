@@ -8,7 +8,7 @@ pygame.freetype.init()
 
 widthScreen, heightScreen = 1000, 750
 screenWindow = pygame.display.set_mode((1000, 750))
-pygame.display.set_caption("fuck you")
+pygame.display.set_caption("something")
 
 
 class TestText(pygame.sprite.Sprite):
@@ -23,7 +23,7 @@ class TestText(pygame.sprite.Sprite):
 
         self.rect = self.image.get_rect()
 
-        self.font.render_to(self.image, (0,0), "hi", fgcolor=(255,255,255))
+        self.font.render_to(self.image, (0, 0), "hi", fgcolor=(255, 255, 255))
 
 
 test = TestText()
@@ -37,7 +37,7 @@ while running:
         if event.type == pygame.QUIT:
             running = False
 
-    screenWindow.fill((0,0,0))
+    screenWindow.fill((0, 0, 0))
 
     ha.update()
     ha.draw(screenWindow)
